@@ -26,12 +26,76 @@
   </header>
 
   <main>
+    <!-- AI-assisted (Claude), checked by me: decorative hero layout and SVG illustration -->
     <section class="hero" id="home">
-      <div class="container">
-        <h1>Thendral Organics</h1>
-        <p class="tagline">Fresh millets and cold-pressed oils from local farms</p>
-        <a class="btn btn-hero" href="#products">Shop now</a>
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-badge">100% organic · Coimbatore</p>
+          <h1>Thendral Organics</h1>
+          <p class="tagline">Fresh millets and cold-pressed oils from local farms</p>
+          <div class="hero-actions">
+            <a class="btn btn-hero" href="#products">Shop now</a>
+            <a class="btn btn-outline" href="https://wa.me/919876543210">Order on WhatsApp</a>
+          </div>
+          <ul class="hero-points">
+            <li><span class="point-icon" aria-hidden="true">🌾</span> Straight from local farms</li>
+            <li><span class="point-icon" aria-hidden="true">🫙</span> Wood-pressed, no chemicals</li>
+            <li><span class="point-icon" aria-hidden="true">🛵</span> Delivery across Coimbatore</li>
+          </ul>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 400 320" focusable="false">
+            <defs>
+              <clipPath id="art-frame">
+                <rect x="0" y="0" width="400" height="320" rx="40"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#art-frame)">
+            <rect x="0" y="0" width="400" height="320" fill="#E3F2FD"/>
+            <circle cx="300" cy="80" r="46" fill="#FFC94D"/>
+            <circle cx="300" cy="80" r="62" fill="#FFC94D" opacity="0.25"/>
+            <path d="M0 230 Q90 150 200 215 T400 190 V320 H0 Z" fill="#A5D6A7"/>
+            <path d="M0 260 Q120 200 240 250 T400 240 V320 H0 Z" fill="#66BB6A"/>
+            <path d="M0 290 Q140 255 280 285 T400 280 V320 H0 Z" fill="#2E7D32"/>
+            <g stroke="#8D6E1F" stroke-width="3" stroke-linecap="round" fill="none">
+              <path d="M60 300 Q58 230 70 170"/>
+              <path d="M85 300 Q86 240 100 185"/>
+              <path d="M110 300 Q112 250 122 205"/>
+            </g>
+            <g fill="#E0A526">
+              <ellipse cx="70" cy="165" rx="7" ry="16"/>
+              <ellipse cx="62" cy="185" rx="6" ry="13" transform="rotate(-25 62 185)"/>
+              <ellipse cx="78" cy="190" rx="6" ry="13" transform="rotate(25 78 190)"/>
+              <ellipse cx="100" cy="180" rx="7" ry="16"/>
+              <ellipse cx="92" cy="200" rx="6" ry="13" transform="rotate(-25 92 200)"/>
+              <ellipse cx="108" cy="204" rx="6" ry="13" transform="rotate(25 108 204)"/>
+              <ellipse cx="122" cy="200" rx="6" ry="14"/>
+            </g>
+            <g>
+              <rect x="262" y="178" width="22" height="18" rx="3" fill="#1B5E20"/>
+              <path d="M252 196 h42 v78 a8 8 0 0 1 -8 8 h-26 a8 8 0 0 1 -8 -8 Z" fill="#F9D56E" stroke="#1B5E20" stroke-width="3"/>
+              <rect x="258" y="222" width="30" height="26" rx="3" fill="#FFF8E1"/>
+              <path d="M266 238 q7 -12 14 0 q-7 6 -14 0" fill="#2E7D32"/>
+            </g>
+            <g>
+              <rect x="306" y="222" width="54" height="10" rx="4" fill="#8D6E1F"/>
+              <path d="M310 232 h46 v44 a8 8 0 0 1 -8 8 h-30 a8 8 0 0 1 -8 -8 Z" fill="#FFF8E1" stroke="#8D6E1F" stroke-width="3"/>
+              <circle cx="322" cy="258" r="3" fill="#C62828"/>
+              <circle cx="333" cy="264" r="3" fill="#E0A526"/>
+              <circle cx="344" cy="256" r="3" fill="#C62828"/>
+              <circle cx="327" cy="270" r="3" fill="#E0A526"/>
+              <circle cx="340" cy="272" r="3" fill="#C62828"/>
+            </g>
+            <path d="M190 110 q20 -30 46 -18 q-18 26 -46 18 Z" fill="#43A047"/>
+            <path d="M200 104 l30 -10" stroke="#1B5E20" stroke-width="2"/>
+            </g>
+          </svg>
+        </div>
       </div>
+      <svg class="hero-wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <path d="M0 40 C240 90 480 0 720 30 C960 60 1200 10 1440 40 V80 H0 Z" fill="#FFFFFF"/>
+      </svg>
     </section>
 
     <section class="products" id="products" aria-labelledby="products-heading">
@@ -78,5 +142,6 @@
 
   <script src="js/cart.js"></script>
   <script src="js/app.js"></script>
+  <script src="js/decor.js"></script>
 </body>
 </html>
