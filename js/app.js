@@ -65,7 +65,7 @@ function createCard(product) {
   button.type = "button";
   button.className = "btn add-btn";
   button.textContent = "Add to cart";
-  button.setAttribute("aria-label", "Add " + product.name + " to cart");
+  button.setAttribute("aria-label", "Add to cart: " + product.name);
 
   if (!product.inStock) {
     const label = document.createElement("p");
@@ -113,8 +113,9 @@ filterButtons.addEventListener("click", event => {
     return;
   }
   activeCategory = button.dataset.category;
-  filterButtons.querySelectorAll("button").forEach(btn => btn.classList.remove("active"));
-  button.classList.add("active");
+  filterButtons.querySelectorAll("button").forEach(btn => {
+    btn.setAttribute("aria-pressed", btn === button ? "true" : "false");
+  });
   showProducts();
 });
 

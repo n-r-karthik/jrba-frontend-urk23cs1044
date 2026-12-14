@@ -8,6 +8,7 @@
   --white: #FFFFFF;
   --danger: #B71C1C;
   --radius: 10px;
+  --focus: #0B57D0;
 }
 
 *,
@@ -34,6 +35,28 @@ img {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 16px;
+}
+
+/* Keyboard focus - always visible */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--white);
+  color: var(--green-dark);
+  padding: 8px 12px;
+  z-index: 10;
+}
+
+.skip-link:focus {
+  left: 8px;
 }
 
 /* Header */
@@ -142,6 +165,10 @@ img {
   margin-bottom: 16px;
 }
 
+.search-box label {
+  font-weight: bold;
+}
+
 .search-box input {
   width: 100%;
   max-width: 400px;
@@ -168,7 +195,7 @@ img {
   cursor: pointer;
 }
 
-.filter-btn.active {
+.filter-btn[aria-pressed="true"] {
   background: var(--green);
   color: var(--white);
   font-weight: bold;
@@ -176,7 +203,7 @@ img {
 
 .result-count {
   margin: 0 0 8px;
-  color: #888888;
+  color: var(--muted);
 }
 
 .status {
