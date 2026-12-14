@@ -73,6 +73,8 @@ function createCard(product) {
     label.textContent = "Out of stock";
     body.append(label);
     button.disabled = true;
+  } else {
+    button.addEventListener("click", () => addToCart(product));
   }
 
   body.append(button);
