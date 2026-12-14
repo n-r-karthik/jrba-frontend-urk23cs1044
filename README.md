@@ -4,8 +4,8 @@ A mobile-first product page for **Thendral Organics**, a small organic food shop
 
 - **Student:** N R Karthik
 - **Register number:** URK23CS1044
-- **Live site:** https://YOUR-GITHUB-USERNAME.github.io/jrba-frontend-URK23CS1044/
-- **Repository:** https://github.com/YOUR-GITHUB-USERNAME/jrba-frontend-URK23CS1044
+- **Live site:** https://n-r-karthik.github.io/jrba-frontend-urk23cs1044/
+- **Repository:** https://github.com/n-r-karthik/jrba-frontend-urk23cs1044
 
 ## Features
 - Semantic layout (header, nav, main, section, article, footer) with a responsive CSS Grid: 1 / 2 / 4 columns at 360 / 600 / 1024 px
@@ -26,7 +26,7 @@ A mobile-first product page for **Thendral Organics**, a small organic food shop
 | `BUGS.md` | Cart bugs fixed |
 
 ## How to run
-1. Clone the repository: `git clone https://github.com/YOUR-GITHUB-USERNAME/jrba-frontend-URK23CS1044.git`
+1. Clone the repository: `git clone https://github.com/n-r-karthik/jrba-frontend-urk23cs1044.git`
 2. Open the folder in VS Code.
 3. Right-click `index.html` → **Open with Live Server** (`fetch` does not work from a `file://` address).
 4. Or open the live site link above.
