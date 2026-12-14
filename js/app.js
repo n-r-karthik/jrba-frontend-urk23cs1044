@@ -81,7 +81,12 @@ function createCard(product) {
 }
 
 function getFilteredProducts() {
-  return allProducts;
+  const query = searchInput.value.trim().toLowerCase();
+  return allProducts.filter(product => {
+    const matchesCategory = activeCategory === "All" || product.category === activeCategory;
+    const matchesSearch = product.name.toLowerCase().includes(query);
+    return matchesCategory && matchesSearch;
+  });
 }
 
 function showProducts() {
@@ -99,5 +104,18 @@ function showProducts() {
 
   resultCount.textContent = "Showing " + products.length + " of " + allProducts.length + " products";
 }
+
+filterButtons.addEventListener("click", event => {
+  const button = event.target.closest("button");
+  if (!button) {
+    return;
+  }
+  activeCategory = button.dataset.category;
+  filterButtons.querySelectorAll("button").forEach(btn => btn.classList.remove("active"));
+  button.classList.add("active");
+  showProducts();
+});
+
+searchInput.addEventListener("input", showProducts);
 
 loadProducts();
